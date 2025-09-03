@@ -1,0 +1,33 @@
+
+div{
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 20%;
+    text-align: center;
+}
+
+
+body{
+    background-color: black;
+}
+img{
+    width: 100%;
+   border: 5px solid white;
+  
+}
+
+h1{
+    
+    color: aliceblue;
+    
+    
+}
+
+h2{
+    
+    color: aliceblue;
+    font-family: "Caveat", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal; ;;
+}
